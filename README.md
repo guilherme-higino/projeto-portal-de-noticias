@@ -5,8 +5,9 @@
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 <h1 align="center">📰 Tech News</h1>
--Uma homepage moderna de um portal de notícias sobre tecnologia, desenvolvida com HTML5 e CSS3, focada em layout responsivo, organização visual de conteúdo e boas   práticas de desenvolvimento front-end.
--O projeto simula um portal de notícias com diferentes categorias da área de tecnologia, apresentando conteúdos em destaque, seções organizadas e cards de notícias.
+- Uma homepage moderna de um portal de notícias sobre tecnologia, desenvolvida com HTML5 e CSS3, focada em layout responsivo, organização visual de conteúdo e boas práticas de desenvolvimento front-end.
+
+- O projeto simula um portal de notícias com diferentes categorias da área de tecnologia, apresentando conteúdos em destaque, seções organizadas e cards de notícias.
 
 ---
 
@@ -31,11 +32,17 @@
 ## 🎯 Objetivo do Projeto
 
 - Este projeto foi desenvolvido com o objetivo de praticar e consolidar conhecimentos fundamentais de desenvolvimento front-end, incluindo:
+
   Estruturação semântica com HTML5
+
   Construção de layouts modernos com CSS Grid
+
   Alinhamento e distribuição de elementos com Flexbox
+
   Organização de conteúdo em cards de notícias
+
   Hierarquia visual de informação
+
   Estruturação de páginas inspiradas em portais profissionais
 
 ---
@@ -43,10 +50,15 @@
 ## 📚 Aprendizados
 
 - Durante o desenvolvimento deste projeto eu aprimorei principalmente:
+
   Construção de layouts complexos com CSS Grid
+
   Criação de componentes reutilizáveis
+
   Organização de conteúdo em interface de notícias
+
   Aplicação de boas práticas de HTML semântico
+
   Desenvolvimento de interfaces inspiradas em produtos reais
 
 ---
@@ -64,10 +76,15 @@
 ## 🚧 Melhorias Futuras
 
 - Algumas melhorias planejadas para evolução do projeto:
+
   🔎 Implementar sistema de busca funcional
+
   📱 Melhorar a responsividade para dispositivos móveis
+
   📰 Criar páginas individuais para cada notícia
+
   ⚡ Adicionar JavaScript para conteúdo dinâmico
+
   🌐 Integração com API de notícias
 
 ---

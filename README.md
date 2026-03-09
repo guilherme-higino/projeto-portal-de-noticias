@@ -5,9 +5,9 @@
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 <h1 align="center">📰 Tech News</h1>
-- Uma homepage moderna de um portal de notícias sobre tecnologia, desenvolvida com HTML5 e CSS3, focada em layout responsivo, organização visual de conteúdo e boas práticas de desenvolvimento front-end.
+Uma homepage moderna de um portal de notícias sobre tecnologia, desenvolvida com HTML5 e CSS3, focada em layout responsivo, organização visual de conteúdo e boas práticas de desenvolvimento front-end.
 
-- O projeto simula um portal de notícias com diferentes categorias da área de tecnologia, apresentando conteúdos em destaque, seções organizadas e cards de notícias.
+O projeto simula um portal de notícias com diferentes categorias da área de tecnologia, apresentando conteúdos em destaque, seções organizadas e cards de notícias.
 
 ---
 

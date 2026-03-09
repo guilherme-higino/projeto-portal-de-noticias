@@ -11,6 +11,12 @@ O projeto simula um portal de notícias com diferentes categorias da área de te
 
 ---
 
+## 🎓 Sobre o projeto
+
+Este projeto foi desenvolvido como parte da formação **Full-Stack da Rocketseat**, com o objetivo de praticar a construção de layouts modernos utilizando **HTML e CSS**, aplicando conceitos como **CSS Grid, Flexbox e organização de interfaces de conteúdo**.
+
+---
+
 ## 📸 Preview do Projeto
 
 <p align="center">
